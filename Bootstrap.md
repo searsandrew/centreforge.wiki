@@ -1,5 +1,3 @@
-# Bootstrap
-
 Centreforge comes pre-loaded with the latest version [Twitter Bootstrap 3](http://getbootstrap.com/). We include the entire bootstrap library with our build including all of the CSS, Javascript, and add-ons so that you can utilize everything in your builds.
 
 >**A Note on Bootstrap 4**
