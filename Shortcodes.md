@@ -42,6 +42,20 @@ Bootstrap Column Parameters:
 | xclass    | Any extra classes you want to add                                            | optional | any text    | none    |
 | data      | Data attribute and value pairs separated by a comma. Pairs separated by pipe | optional | any text    | none    |
 
+### Bootstrap Alerts
+
+Basic Example:
+
+`[bs-alert type="success" dismissible="true"]Alert Content Here[/bs-alert]`
+
+Bootstrap Alert Parameters:
+
+| Parameter   | Description                                                                     | Required | Values                         | Default |
+|-------------|---------------------------------------------------------------------------------|----------|--------------------------------|---------|
+| type        | Wrap your text with one of the four contextual classes for basic alert messages | yes      | success, info, warning, danger | success |
+| dismissable | Allow the view to "dismiss" or remove this alert.                               | yes      | true, false                    | false   |
+| xclass      | Size of column on medium screens (greater than 992px)                           | optional | any text                       |         |
+| data        | Data attribute and value pairs separated by a comma. Pairs separated by pipe    | optional | any text                       |         |
 
 ### Bootstrap Media
 
@@ -65,19 +79,47 @@ Media Parameters:
 
 Currently re-working list groups for 2.2.1
 
-### Alerts
+### Buttons
 
 Basic Example:
 
-`[bs-alert type="success"]Alert Content Here[/bs-alert]`
+`[button url="domain.com" class="primary" size=""]Button Text Here[/button]`
 
 Parameters:
 
-| Parameter   | Description                                    | Required | Values      | Default |
-|-------------|------------------------------------------------|----------|-------------|---------|
-| type        | What type of alert is this?                    | yes      | true, false | false   |
-| dismissable | Is this a dismissable alert or not?            | yes      | true, false | false   |
-| xclass      | Add any extra classes to this div              | no       | any text    |         |
-| data        | Add any additional data-attributes to this div | no       | any text    |         |
+| Parameter | Description                       | Required | Values                                        | Default |
+|-----------|-----------------------------------|----------|-----------------------------------------------|---------|
+| url       | URL you want to link to           | yes      | any url                                       |         |
+| class     | What type of button is this?      | yes      | default, primary, success, info, warning, danger, link | default|
+| size      | What size of button               | yes      | lg, md, sm, xs                                | md      |
+| style     | Custom CSS styles you wish to add | optional | any text                                      |         |
 
-## 
+### Modal Windows
+
+Basic Example:
+
+`[modal button="Button Text" btnopenclass="success" title="This is the title" btncloseclass="warning" footer="Footer Text?" modalsize="" modalid="12"]Modal Text Here[/modal]`
+
+Parameters:
+
+| Parameter     | Description                                                                                 | Required | Values                                                 | Default       |
+|---------------|---------------------------------------------------------------------------------------------|----------|--------------------------------------------------------|---------------|
+| button        | The text of this button                                                                     | yes      | any text                                               | Click to Open |
+| btnopenclass  | The class type of the open button                                                           | yes      | default, primary, success, info, warning, danger, link | default       |
+| title         | Title text in the modal window                                                              | yes      | any text                                               |               |
+| btncloseclass | The class type of the open button                                                           | yes      | default, primary, success, info, warning, danger, link | default       |
+| footer        | Text in the footer of the modal window                                                      | optional | any text                                               |               |
+| modalsize     | The size of the modal window                                                                | optional | default, large, small                                  | default       |
+| modalid       | The ID of the modal window (must be unique if there are multiple modal windows on the page) | optional | any-text, no spaces allowed                            | modal-1       |
+
+### Logged In Text
+
+Basic Example:
+
+`[loggedin no="I'm logged out"]Logged In people will see text here.[/loggedin]`
+
+Parameters:
+
+| Parameter | Description                               | Required | Values   | Default |
+|-----------|-------------------------------------------|----------|----------|---------|
+| no        | Text shown if user is logged out (public) | optional | any text |         |
