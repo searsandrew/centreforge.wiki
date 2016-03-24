@@ -2,9 +2,9 @@
 
 Centreforge comes pre-loaded with the latest version [Twitter Bootstrap 3](http://getbootstrap.com/). We include the entire bootstrap library with our build including all of the CSS, Javascript, and add-ons so that you can utilize everything in your builds.
 
-#### A Note on Bootstrap 4
+>**A Note on Bootstrap 4**
 
-The Bootstrap team has committed to supporting Bootstrap 3 with critical bug fixes and documentation improvements for the foreseeable future. We've gone over the entire Bootstrap 4 documentation, and we're really excited about all of the new improvements; SASS, Flexbox, etc - however we also know Centreforge Core is in use in active sites, and drastic changes will destroy those sites. Therefore, for the time being, we are going to keep Centreforge Core a Bootstrap 3 product. We're going to keep adding features and refining our code, so our development won't stagnate, but it will all be within the framework of Bootstrap 3. When we eventually do move to Bootstrap 4, we will setup a new theme updater so customers do not accidentally overwrite their core.
+>The Bootstrap team has committed to supporting Bootstrap 3 with critical bug fixes and documentation improvements for the foreseeable future. We've gone over the entire Bootstrap 4 documentation, and we're really excited about all of the new improvements; SASS, Flexbox, etc - however we also know Centreforge Core is in use in active sites, and drastic changes will destroy those sites. Therefore, for the time being, we are going to keep Centreforge Core a Bootstrap 3 product. We're going to keep adding features and refining our code, so our development won't stagnate, but it will all be within the framework of Bootstrap 3. When we eventually do move to Bootstrap 4, we will setup a new theme updater so customers do not accidentally overwrite their core.
 
 ### Custom Bootstrap CSS
 
