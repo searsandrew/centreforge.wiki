@@ -1,5 +1,3 @@
-# Shortcodes
-
 Centreforge comes pre-loaded with several handy shortcodes that you can use right away in your project.  I will list them all out below, but you can access many of them via the "Shortcodes" drop down button in the TinyMCE editor on any of your pages.
 
 * [PDF Icon](#pdf-icon)
