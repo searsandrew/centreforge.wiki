@@ -14,4 +14,12 @@ Basic Example:
 
 Media Parameters
 
-
+| Parameter  | Description                                                   | Required | Values             | Default |
+|------------|---------------------------------------------------------------|----------|--------------------|---------|
+| list       | Is this a list?                                               | no       | true, false        | false   |
+| title      | The title of this media object                                | no       | any text           |         |
+| url        | What should the image link to                                 | yes      | any url            | #       |
+| img        | Link to the image                                             | yes      | any image url      | #       |
+| horizontal | Should this image align to the left of the text or the right? | yes      | left, right        | left    |
+| vertical   | How should this image align vertically next to the text?      | yes      | top, middle, right | top     |
+| heading    | What size should the heading be?                              | yes      | 1, 2, 3, 4, 5, 6   | 4       |
