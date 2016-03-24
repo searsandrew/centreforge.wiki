@@ -1,0 +1,4 @@
+# Welcome to the Centreforge Core Documentation!  
+Centreforge is a powerful WordPress theme that is built with a Bootstrap Base.  It is designed for freelance developers to create child themes for Customer sites and it includes many useful short codes, functions, and styles out of the box to help streamline your WordPress build process.
+
+If you wish to contribute to this project, check out the [issues section](https://github.com/searsandrew/centreforge/issues) on GitHub as we are always adding enhancements and bug fixes to this list.  Feel free to fork our project and send us a pull request.  We build all our new releases on the development branch and merge them into master once we have the build stabilized.
