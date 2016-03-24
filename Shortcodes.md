@@ -2,6 +2,15 @@
 
 Centreforge comes pre-loaded with several handy shortcodes that you can use right away in your project.  I will list them all out below, but you can access many of them via the "Shortcodes" drop down button in the TinyMCE editor on any of your pages.
 
+* [PDF Icon][]
+* Bootstrap Columns
+* Bootstrap Alerts
+* Bootstrap Media
+* List Groups
+* Buttons
+* Modal Windows
+* Logged In Text
+
 ### PDF Icon
 
 This appears to be broken at the moment.  (Issue #16)
