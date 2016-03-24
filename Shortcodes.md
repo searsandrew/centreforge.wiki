@@ -12,7 +12,7 @@ Basic Example:
 
 `[media list="FALSE" title="Hello" url="https://www.apple.com" img="link-to-my-image.jpg" horizontal="left" vertical="top" heading="1"]Media Object Content Here[/media]`
 
-Media Parameters
+Media Parameters:
 
 | Parameter  | Description                                                   | Required | Values             | Default |
 |------------|---------------------------------------------------------------|----------|--------------------|---------|
