@@ -1,0 +1,7 @@
+Centreforge uses a [Walker](https://codex.wordpress.org/Class_Reference/Walker) to build up a Bootstrap friendly navigation out of the box. By default Centreforge comes with three prebuilt nav menus. These menus are; standard, fixed, and top. They have a configuration available to be the default color or inverse. *We are rebuilding the Prebuilt Nav Headers to be 100% Customizer friendly*.
+
+## Customizer
+Using the Nav Walker is easy, simply select the nav you want to use in the WordPress customizer. You can add a logo to the brand by uploading the logo in the customizer as well. If you do not upload a logo, the Navigation will default to using your site name in place of the branding.
+
+## Custom Nav Walker
+You can add a custom Nav Walker by modifying the following code to fit your needs. See the WordPress documentation on Walkers for Syntax specifications.
