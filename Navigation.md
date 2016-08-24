@@ -5,4 +5,4 @@ Centreforge uses a [Walker](https://codex.wordpress.org/Class_Reference/Walker) 
 Using the Nav Walker is easy, simply select the nav you want to use in the WordPress customizer. You can add a logo to the brand by uploading the logo in the customizer as well. If you do not upload a logo, the Navigation will default to using your site name in place of the branding.
 
 ## Custom Nav Walker
-You can add a custom Nav Walker by modifying the following code to fit your needs. See the WordPress documentation on Walkers for Syntax specifications.
+You can add a custom Nav Walker by duplicating the `nav-bootstrap.php` file in your child theme to fit your needs. See the WordPress documentation on Walkers for Syntax specifications.
